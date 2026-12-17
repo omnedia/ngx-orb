@@ -13,7 +13,7 @@ This library is part of the NGXUI ecosystem. View all available components at [h
 * Procedural 3D orb shader using OGL, running on a real WebGL canvas.
 * Fully interactive: reacts to hover and mouse movement, with smooth signal-driven animation.
 * Customize hue, hover intensity, auto-rotation on hover, forced hover state.
-* Standalone Angular 20: SSR-safe, zone-less, signals-based inputs.
+* Standalone Angular 22: SSR-safe, zone-less, signals-based inputs.
 * Animation is paused automatically when out of view (IntersectionObserver).
 * Responsive: resizes to its parent container.
 * Proper cleanup: no memory leaks, disposes GL context and events.
@@ -84,7 +84,7 @@ Use it in your template:
 * Animation pauses when component is out of view.
 * SSR-safe: DOM access is guarded.
 * All inputs are reactive/signals, update instantly.
-* Zone-free, standalone Angular 20 component.
+* Zone-free, standalone Angular 22 component.
 * Full disposal on destroy: cleans GL, removes listeners, releases context.
 
 ## Contributing
